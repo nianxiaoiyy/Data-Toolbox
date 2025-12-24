@@ -1,0 +1,237 @@
+I:\交互式数据看板>streamlit run app.py
+
+欢迎使用 Streamlit！
+
+如果您想接收有用的入门电子邮件、新闻、优惠、促销活动以及偶尔的赠品，
+请在下方输入您的电子邮件地址。否则，请将此字段留空。
+
+电子邮件：aixiaoiyy@outlook.com
+
+您可以在 https://streamlit.io/privacy-policy 查看我们的隐私政策
+
+摘要：
+- 这个开源库会收集使用统计信息。
+- 我们无法查看也不会存储 Streamlit 应用程序中的信息，
+例如文本、图表、图像等。
+- 遥测数据存储在美国的服务器上。
+- 如果您想选择退出，请将以下内容添加到 %userprofile%/.streamlit/config.toml 文件中，
+如果该文件不存在，请创建它：
+
+[browser]
+gatherUsageStats = false
+
+
+您现在可以在浏览器中查看您的 Streamlit 应用程序。
+
+本地 URL：http://localhost:8501
+网络 URL：http://192.168.3.74:8501
+
+2025-12-25 02:28:14.246 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:14.262 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:14.265 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:48.119 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将于 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:48.142 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将于 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:48.145 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将于 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:48.910 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将于 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:48.935 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将于 2025-12-31 之后移除。对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:48.938 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:49.557 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:49.601 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:49.607 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:50.350 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:50.393 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:28:50.399 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:30:19.855 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width='stretch'`。对于 `use_container_width=False`，请使用 `width='content'`。
+2025-12-25 02:30:19.888 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025-12-31 之后移除。
+
+对于 `use_container_width=True`，请使用 `width=`请使用 `width` 属性代替 `use_container_width`。
+2025-12-25 02:30:19.894 请将 `use_container_width` 替换为 `width`。
+
+`use_container_width` 将在 2025 年 12 月 31 日之后移除。
+
+如果 `use_container_width=True`，请使用 `width='stretch'`。如果 `use_container_width=False`，请使用 `width='content'`。
+
+
+
+
+
+
+I:\交互式数据看板>streamlit run app.py
+
+      Welcome to Streamlit!
+
+      If you'd like to receive helpful onboarding emails, news, offers, promotions,
+      and the occasional swag, please enter your email address below. Otherwise,
+      leave this field blank.
+
+      Email: aixiaoiyy@outlook.com
+
+  You can find our privacy policy at https://streamlit.io/privacy-policy
+
+  Summary:
+  - This open source library collects usage statistics.
+  - We cannot see and do not store information contained inside Streamlit apps,
+    such as text, charts, images, etc.
+  - Telemetry data is stored in servers in the United States.
+  - If you'd like to opt out, add the following to %userprofile%/.streamlit/config.toml,
+    creating that file if necessary:
+
+    [browser]
+    gatherUsageStats = false
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.3.74:8501
+
+2025-12-25 02:28:14.246 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:14.262 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:14.265 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:48.119 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:48.142 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:48.145 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:48.910 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:48.935 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:48.938 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:49.557 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:49.601 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:49.607 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:50.350 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:50.393 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:28:50.399 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:30:19.855 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:30:19.888 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-25 02:30:19.894 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
